@@ -2,7 +2,7 @@
 
 Desktop (Windows) and Android (APK) builds for **Y2K Dollmaker Studio** and **Pocket Y2K Dollmaker**.
 
-Go to releases: https://github.com/meliss4m4rie/empressvanta/releases/tag/v1.1.0 to download!
+Go to releases: [Release v.1.1.1](https://github.com/meliss4m4rie/empressvanta/releases/tag/v1.1.1) to download!
 
 ## 🛠️ Studio + App Features (What You Can Actually Do!!)
 
@@ -17,8 +17,8 @@ Go to releases: https://github.com/meliss4m4rie/empressvanta/releases/tag/v1.1.0
 - 👆🏻 **Right-click / click** on an asset in the build box for the context menu!
 
 ## Downloads & Related Projects
-- **Latest Release (`v1.1.0`):** https://github.com/meliss4m4rie/empressvanta/releases/tag/v1.1.0
-- **Previous Release (`v1.0.0` — Y2K Dollmaker Studio `.exe` / Pocket Y2K Dollmaker `.apk`):** https://github.com/meliss4m4rie/empressvanta/releases/tag/v1.0.0
+- **Latest Release (`v1.1.1`):** https://github.com/meliss4m4rie/empressvanta/releases/tag/v1.1.1
+- **Previous Release (`v1.0.0` — Y2K Dollmaker Studio `.exe` / Pocket Y2K Dollmaker `.apk`):** https://github.com/meliss4m4rie/empressvanta/releases/tag/v1.1.0
 - **iOS Build (`v1.0.0` — Unsigned `App.app` archive):** https://github.com/meliss4m4rie/y2k-dollmaker-studio-ios/releases/tag/v1.0.0
 - **Empress Vanta Web & Dollmaker Repo:** https://github.com/meliss4m4rie/empressvanta
 - **Dollz Vault Assets Repo:** https://github.com/meliss4m4rie/dollz-vault
